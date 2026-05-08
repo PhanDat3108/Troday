@@ -67,7 +67,7 @@ const authService = {
     },
     verifyOtp: async (userData: ResetPasswordData): Promise<AuthResponse> => {
         try {
-            const response = await axios.post<AuthResponse>(`${API_URL}/forgot-password`, userData);
+            const response = await axios.post<AuthResponse>(`${API_URL}/verify-otp`, userData);
             return response.data;
 
         }
@@ -87,7 +87,7 @@ const authService = {
     },
     resetPassword: async (userData: ResetPasswordData): Promise<AuthResponse> => {
         try {
-            const response = await axios.post<AuthResponse>(`${API_URL}/forgot-password`, userData);
+            const response = await axios.post<AuthResponse>(`${API_URL}/reset-password`, userData);
             return response.data;
 
         }

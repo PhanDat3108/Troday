@@ -1,5 +1,5 @@
 import React from 'react';
-import type { SelectProps } from '../types/ui.type'; // Gọi khuôn từ kho
+import type { SelectProps } from '../types/ui.type'; 
 
 export default function Select({ name, value, options, onChange }: SelectProps) {
     return (

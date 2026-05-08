@@ -1,4 +1,5 @@
 import React from "react";
+import type { ReactNode } from "react";
 
 
 interface InputProps {
@@ -22,5 +23,21 @@ interface SelectProps {
     value: string;
     options: OptionType[];
     onChange: (e: React.ChangeEvent<HTMLSelectElement>) => void;
+}
+
+export interface ColumnDef<T> {
+    header: string; 
+    accessorKey?: keyof T; 
+
+    
+    render?: (item: T) => ReactNode;
+}
+
+
+export interface TableProps<T> {
+    columns: ColumnDef<T>[]; 
+    data: T[];             
+    isLoading?: boolean;     
+    emptyMessage?: string;   
 }
 export type { InputProps, ButtonProps, OptionType, SelectProps }

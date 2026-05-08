@@ -9,9 +9,9 @@ export default function ForgotPassword() {
     const navigate = useNavigate();
     const [step, setStep] = useState(1);
     const [formData, setFormData] = useState({
-        email: " ",
-        otp: " ",
-        newpassword: " ",
+        email: "",
+        otp: "",
+        newpassword: "",
     })
     const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
         setFormData({ ...formData, [e.target.name]: e.target.value })
@@ -39,7 +39,7 @@ export default function ForgotPassword() {
     }
     const handleResetPassword = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        const result = await authService.verifyOtp(formData);
+        const result = await authService.resetPassword(formData);
         if (result.success) {
             alert("Mật khẩu mới đã được cập nhật");
             navigate("/login")

@@ -62,74 +62,7 @@ export default function Register() {
                 <Link to="/login">Bạn đã có tài khoản?</Link>
 
             </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
 
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
-            <div style={{ marginTop: '15px', display: 'flex', gap: '10px' }}>
-                <Link to="/login">Bạn đã có tài khoản?</Link>
-
-            </div>
         </div>
     )
 
